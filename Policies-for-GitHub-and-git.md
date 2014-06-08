@@ -26,6 +26,7 @@ _from the CVMix root directory._
 
 ###Branch names
 
+Branch Name | Description
 :--- | :---
 `master` | Considered the canonical working branch.
 `bugfix/<title_of_bugfix>` | For candidate bug fixes.
