@@ -1,9 +1,9 @@
 ###Size/nature of commits
 Commits should be for related code changes. Committed code should be self-consistent (working APIs, pass tests and regressions, and have code-documentation). The commit should be documented in the commit log. Commit log should take the form suggested by [Tim Pope](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html):
 
-One-line summarizing the commit in <=50 characters
+```One-line summarizing the commit in <=50 characters
 
-```Detailed explanation of the commit, rationale, issues addresses, etc.
+Detailed explanation of the commit, rationale, issues addresses, etc.
 goes after a blank line (THE BLANK LINE IS VERY IMPORTANT). Also:
  - It is helpful to use an ascii pseudo-formatting like
    this “-” notation.
@@ -14,7 +14,8 @@ probably indicate when you exceed the 50 characters. Subsequent text
 is best word-wrapped at 72 or 80 characters.
 Here is a ruler:
          1         2         3         4         5         6         7
-1234567890123456789012345678901234567890123456789012345678901234567890```
+1234567890123456789012345678901234567890123456789012345678901234567890
+```
 
 _Note: as of commit `38743d189c0f73212d9d9b4e3fd546f103762c5d` [Apr 6, 2014] these suggestions can be included in the default commit message by running_
 
