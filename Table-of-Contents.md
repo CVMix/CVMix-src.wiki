@@ -13,19 +13,19 @@ The primary purpose of this wiki is to house the CVMix Developer's Guide documen
  * Size/nature of commits
  * Branch names
  * Quality control
-  1. Regression tests
-  * Using existing tests
-  * Creating new tests
-  * Code documentation
+  - Regression tests
+  - Using existing tests
+  - Creating new tests
+  - Code documentation
  * Procedures for read-only users (general public)
-  1. Forking for your own development (needed for new members)
+  - Forking for your own development (needed for new members)
  * Procedures for committing code (read-only users and write-access developers)
-  1. Using branches
-  * Pushing bug fixes (rapid-response pull requests)
-  * Pushing a feature request
-  * Pushing candidate modules (more strictly reviewed pull requests)
-  * Pull requests
-* Becoming a write-access developer
+  - Using branches
+  - Pushing bug fixes (rapid-response pull requests)
+  - Pushing a feature request
+  - Pushing candidate modules (more strictly reviewed pull requests)
+  - Pull requests
+ * Becoming a write-access developer
 1. Development Guidelines
 * Consistent naming for modules, procedures, variables, etc
 * Chapter for CVMix scientific description
