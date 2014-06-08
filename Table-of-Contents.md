@@ -2,8 +2,8 @@ The primary purpose of this wiki is to house the CVMix Developer's Guide documen
 
 # Table of contents
 1. Purpose of this developers guide
-* How to contribute to CVMix, a 5 step process
-* Who’s who?
+  * How to contribute to CVMix, a 5 step process
+  * Who’s who?
 1. Structure of a CVmix module / how to call CVMix from an OGCM
 * Sequence of calls (init, calc, finalize)
 * Passing/setting  parameters
