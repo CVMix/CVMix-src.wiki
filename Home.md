@@ -29,7 +29,7 @@ The primary purpose of this wiki is to house the CVMix Developer's Guide documen
 1. [Development Guidelines](https://github.com/CVMix/CVMix-src/wiki/Development-Guidelines)
     1. [Consistent naming for modules, procedures, variables, etc](https://github.com/CVMix/CVMix-src/wiki/Development-Guidelines#consistent-naming-for-modules-procedures-variables-etc)
     * [Chapter for CVMix scientific description](https://github.com/CVMix/CVMix-src/wiki/Development-Guidelines#chapter-for-cvmix-scientific-description)
-1. How to compile CVmix
+1. [How to Compile CVMix](https://github.com/CVMix/CVMix-src/wiki/How-to-Compile-CVMix)
 1. How to develop a new physics module
     1. Structure
     * Documentation
