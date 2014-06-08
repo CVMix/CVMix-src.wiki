@@ -35,21 +35,21 @@ The master branch is reserved for the core developers to maintain the sanctioned
 
 ###Quality control
 
-*Regression tests*
+####Regression tests
 
 Every mixing module has an associated regression test to ensure that updates to the library do not break existing code. Currently these tests need to be run manually (and individually), but we are looking in to options for automated testing as well as a single batch script that can be run before a pull request is made.
 
-*Using existing tests*
+####Using existing tests
 
 A prerequisite to the submission of a new CVMix module is to successfully complete the suite of regression tests already in place for existing CVMix modules. This step helps insure that the code meets a standard level of integrity and usability, and that it does not break other CVMix code already part of the repository.
 
-*Creating new tests*
+####Creating new tests
 
 When adding a new mixing module to the library, you must also provide a new regression test. The test should be time-independent and cover as many branches through the code as possible, preferably while remaining light-weight enough to run on a single processor (single-column / time-independent is ideal, but not a strict requirement). Data should be written out using routines in `cvmix_io.F90`, with the `_NETCDF` macro used to determine if output should be in netCDF format or plain text.
 
 The test must also include a script for analyzing output [_MNL Note: NCL is currently language of choice, but maybe that will change?_]. Many tests are simply cases described in the peer-reviewed paper that originally outlined the mixing method; these tests contain NCL scripts that generate plots visually confirming the paper results. For example, many of the plots from [Large, _et al._, (1994)](http://onlinelibrary.wiley.com/doi/10.1029/94RG01872/abstract) can be reproduced by CVMix tests.
 
-*Code documentation*
+####Code documentation
 
 _[MNL Note: coming soon?]_
 
@@ -57,7 +57,7 @@ _[MNL Note: coming soon?]_
 
 Any user has read-access to the CVMix repository. If a user/developer wishes to submit code to the CVMix project for either a bug fix, new feature or new physics module, he/she should take the following steps. From here onwards, it is assumed that the developer has a valid github account.
 
-*Forking for your own development (needed for new members)*
+####Forking for your own development (needed for new members)
 
 At the [CVMix source repository](https://github.com/CVMix/CVMix-src), click “Fork” (top-right), This step creates a complete snap-shot of the CVMix-src repository under your account. To clone (download) the code issue:
 
@@ -69,7 +69,7 @@ where `<user>` should be replaced by your github username. You have the ability 
 
 The sections lays out three steps to submitting code updates or any form. Branch creation, pushing code and submitting a pull request.
 
-*Using branches*
+####Using branches
 
 Contributed code is never committed directly to the master branch which requires code updates to be sanctioned and pass all necessary tests and quality control. Candidate code, whether for a bugfix, feature request or new physics module, should be committed on branches with descriptive names consistent with the branch names section. To create a branch, start from the master branch and create as follows:
 
@@ -80,7 +80,7 @@ $ git checkout -b <branch_type>/<title_of_code_changes>
 
 where `<branch_type>` might be `bugfix`, `feature` or `new_module`. Once code has been committed and tested on the branch, a pull request is required to have the code merged on to the master branch.
 
-*Pushing bug fixes (rapid-response pull requests)*
+####Pushing bug fixes (rapid-response pull requests)
 
 A bugfix is specifically a change to existing code on the master branch that fixes either a functional behavior or changes numerical results. Bugfixes should be on branches named `bugfix/<title_of_bugfix>`, created using:
 
@@ -97,7 +97,7 @@ at which point you will be prompted to write out a commit log. Please follow the
 
 `$ git push`
 
-*Pushing a feature request*
+####Pushing a feature request
 
 Feature requests include answer preserving refactoring of code, answer-changing new formulations or versions of existing code, API changes (changes to arguments of routines or parameter names). As for all code submissions, feature requests should be submitted on a branch. For example, the command to create a new feature branch is:
 
@@ -108,11 +108,11 @@ $ git checkout -b feature/<title_of_feature>
 
 As with bug fixes, you will then need to commit and push your changes.
 
-*Pushing candidate modules (more strictly reviewed pull requests)*
+####Pushing candidate modules (more strictly reviewed pull requests)
 
 _[MNL Note: coming soon?]_
 
-*Pull requests*
+####Pull requests
 
 A pull request is required to have code considered for merging onto the master branch. This step provides a mechanism for code review. If you created a branch on the main repository, a pull request is instigated through the [CVmix-src GitHub page](https://github.com/CVMix/CVMix-src) via the [Pull requests](https://github.com/CVMix/CVMix-src/pulls) side menu. If you forked the repository, you will find similar links to Pull requests in the side menu of the corresponding GitHub website.
 
