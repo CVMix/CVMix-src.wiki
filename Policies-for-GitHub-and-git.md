@@ -26,10 +26,10 @@ _from the CVMix root directory._
 
 ###Branch names
 
-* `master` -- Considered the canonical working branch.
-* `bugfix/<title_of_bugfix>` -- For candidate bug fixes.
-* `feature/<title_of_new_feature>` -- For new features in existing code.
-* `new_module/<title_of_new_module>` -- For new physics modules.
+`master` | Considered the canonical working branch.
+`bugfix/<title_of_bugfix>` | For candidate bug fixes.
+`feature/<title_of_new_feature>` | For new features in existing code.
+`new_module/<title_of_new_module>` | For new physics modules.
 
 The master branch is reserved for the core developers to maintain the sanctioned code. Sanctioned code passes all the regression tests and represents our best understanding of what the physics should be doing.
 
