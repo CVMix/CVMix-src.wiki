@@ -1,7 +1,8 @@
 ###Size/nature of commits
 Commits should be for related code changes. Committed code should be self-consistent (working APIs, pass tests and regressions, and have code-documentation). The commit should be documented in the commit log. Commit log should take the form suggested by [Tim Pope](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html):
 
-```One-line summarizing the commit in <=50 characters
+```
+One-line summarizing the commit in <=50 characters
 
 Detailed explanation of the commit, rationale, issues addresses, etc.
 goes after a blank line (THE BLANK LINE IS VERY IMPORTANT). Also:
