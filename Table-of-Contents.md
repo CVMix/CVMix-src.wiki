@@ -2,19 +2,29 @@ The primary purpose of this wiki is to house the CVMix Developer's Guide documen
 
 # Table of contents
 1. Purpose of this developers guide
-  * How to contribute to CVMix, a 5 step process
-  * Who’s who?
+ * How to contribute to CVMix, a 5 step process
+ * Who’s who?
 1. Structure of a CVmix module / how to call CVMix from an OGCM
-* Sequence of calls (init, calc, finalize)
-* Passing/setting  parameters
-* Encapsulation of variables in a column
-* Low level calls vs CVMix data structures
+ * Sequence of calls (init, calc, finalize)
+ * Passing/setting  parameters
+ * Encapsulation of variables in a column
+ * Low level calls vs CVMix data structures
 1. Policies for github/git
-* Size/nature of commits
-* Branch names
-* Quality control
-* Procedures for read-only users (general public)
-* Procedures for committing code (read-only users and write-access developers)
+ * Size/nature of commits
+ * Branch names
+ * Quality control
+  * Regression tests
+  * Using existing tests
+  * Creating new tests
+  * Code documentation
+ * Procedures for read-only users (general public)
+  * Forking for your own development (needed for new members)
+ * Procedures for committing code (read-only users and write-access developers)
+  * Using branches
+  * Pushing bug fixes (rapid-response pull requests)
+  * Pushing a feature request
+  * Pushing candidate modules (more strictly reviewed pull requests)
+  * Pull requests
 * Becoming a write-access developer
 1. Development Guidelines
 * Consistent naming for modules, procedures, variables, etc
