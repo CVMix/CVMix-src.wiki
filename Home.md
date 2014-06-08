@@ -27,7 +27,7 @@ The primary purpose of this wiki is to house the CVMix Developer's Guide documen
       - [Pull requests](https://github.com/CVMix/CVMix-src/wiki/Policies-for-GitHub-and-git#pull-requests)
     * [Becoming a write-access developer](https://github.com/CVMix/CVMix-src/wiki/Policies-for-GitHub-and-git#becoming-a-write-access-developer)
 1. [Development Guidelines](https://github.com/CVMix/CVMix-src/wiki/Development-Guidelines)
-    1. [Consistent naming for modules, procedures, variables, etc(https://github.com/CVMix/CVMix-src/wiki/Development-Guidelines#consistent-naming-for-modules-procedures-variables-etc)
+    1. [Consistent naming for modules, procedures, variables, etc](https://github.com/CVMix/CVMix-src/wiki/Development-Guidelines#consistent-naming-for-modules-procedures-variables-etc)
     * [Chapter for CVMix scientific description](https://github.com/CVMix/CVMix-src/wiki/Development-Guidelines#chapter-for-cvmix-scientific-description)
 1. How to compile CVmix
 1. How to develop a new physics module
