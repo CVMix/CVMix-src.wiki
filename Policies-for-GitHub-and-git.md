@@ -73,8 +73,10 @@ The sections lays out three steps to submitting code updates or any form. Branch
 
 Contributed code is never committed directly to the master branch which requires code updates to be sanctioned and pass all necessary tests and quality control. Candidate code, whether for a bugfix, feature request or new physics module, should be committed on branches with descriptive names consistent with the branch names section. To create a branch, start from the master branch and create as follows:
 
-`$ git checkout master
-$ git checkout -b <branch_type>/<title_of_code_changes>`
+```
+$ git checkout master
+$ git checkout -b <branch_type>/<title_of_code_changes>
+```
 
 where `<branch_type>` might be `bugfix`, `feature` or `new_module`. Once code has been committed and tested on the branch, a pull request is required to have the code merged on to the master branch.
 
@@ -82,8 +84,10 @@ where `<branch_type>` might be `bugfix`, `feature` or `new_module`. Once code ha
 
 A bugfix is specifically a change to existing code on the master branch that fixes either a functional behavior or changes numerical results. Bugfixes should be on branches named `bugfix/<title_of_bugfix>`, created using:
 
-`$ git checkout master
-$ git checkout -b bugfix/<title_of_bugfix>`
+```
+$ git checkout master
+$ git checkout -b bugfix/<title_of_bugfix>
+```
 
 Commit to you local working repository with:
 
@@ -97,8 +101,10 @@ at which point you will be prompted to write out a commit log. Please follow the
 
 Feature requests include answer preserving refactoring of code, answer-changing new formulations or versions of existing code, API changes (changes to arguments of routines or parameter names). As for all code submissions, feature requests should be submitted on a branch. For example, the command to create a new feature branch is:
 
-`$ git checkout master
-$ git checkout -b feature/<title_of_feature>`
+```
+$ git checkout master
+$ git checkout -b feature/<title_of_feature>
+```
 
 As with bug fixes, you will then need to commit and push your changes.
 
