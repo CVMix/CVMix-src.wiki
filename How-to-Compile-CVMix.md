@@ -16,11 +16,11 @@ Build `lib/libcvmix.a` separately, and then link it when building your OGCM.
 To build `lib/libcvmix.a`, run
 
 ```
-make -f $CVMIX_ROOT/src/shared/Makefile       \
-        FC=[fortran compiler]                 \
-        FCFLAGS=[compiler flags]              \
-        SRC_DIR=$CVMIX_ROOT/src/shared        \
-        OBJ_DIR=[place to store .o files]     \
-        INC_DIR=[place to store .mod files]   \
-        LIB_DIR=[place to create libcvmix.a]
+$ make -f $CVMIX_ROOT/src/shared/Makefile       \
+          FC=[fortran compiler]                 \
+          FCFLAGS=[compiler flags]              \
+          SRC_DIR=$CVMIX_ROOT/src/shared        \
+          OBJ_DIR=[place to store .o files]     \
+          INC_DIR=[place to store .mod files]   \
+          LIB_DIR=[place to create libcvmix.a]
 ```
