@@ -2,7 +2,7 @@
 
 1. [Purpose of this Developers Guide](https://github.com/CVMix/CVMix-src/wiki/Purpose-of-this-Developers-Guide)
 * [Structure of a CVMix module / how to call CVMix from an OGCM](https://github.com/CVMix/CVMix-src/wiki/Structure-of-a-CVMix-module#encapsulation-of-variables-in-a-column)
-* Policies for github/git
+* [Policies for GitHub/git](https://github.com/CVMix/CVMix-src/wiki/Policies-for-GitHub---git)
 * Development Guidelines
 * How to compile CVmix
 * How to develop a new physics module
