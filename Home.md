@@ -9,7 +9,7 @@ The primary purpose of this wiki is to house the CVMix Developer's Guide documen
     * [Passing/setting  parameters](https://github.com/CVMix/CVMix-src/wiki/Structure-of-a-CVMix-module#passingsetting--parameters)
     * [Encapsulation of variables in a column](https://github.com/CVMix/CVMix-src/wiki/Structure-of-a-CVMix-module#encapsulation-of-variables-in-a-column)
     * [Low level calls vs CVMix data structures](https://github.com/CVMix/CVMix-src/wiki/Structure-of-a-CVMix-module#low-level-calls-vs-cvmix-data-structures)
-1. [Policies for github/git](https://github.com/CVMix/CVMix-src/wiki/Policies-for-GitHub---git)
+1. [Policies for GitHub/git](https://github.com/CVMix/CVMix-src/wiki/Policies-for-GitHub---git)
     1. [Size/nature of commits](https://github.com/CVMix/CVMix-src/wiki/Policies-for-GitHub---git#sizenature-of-commits)
     * [Branch names](https://github.com/CVMix/CVMix-src/wiki/Policies-for-GitHub---git#branch-names)
     * [Quality control](https://github.com/CVMix/CVMix-src/wiki/Policies-for-GitHub---git#quality-control)
